@@ -69,3 +69,4 @@ Yes, use Stat > Basic Statistics with multiple columns selected, or loop a macro
 Minitab is a registered trademark of Minitab, LLC. This page is an independent quick-start reference and is not affiliated with or endorsed by Minitab, LLC. Interface labels and shortcuts follow Minitab 22 on Windows.
 
 <!-- m:49651b7912 -->
+
